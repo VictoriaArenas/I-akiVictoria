@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>514</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ejercicio PSP 1</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ================== GENERAL ================== */
+QDialog {
+    background-color: #f4f6f8;
+    font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Helvetica Neue&quot;;
+    font-size: 10pt;
+}
+
+/* ================== LABELS ================== */
+QLabel {
+    color: #2c3e50;
+}
+
+/* Título */
+QLabel#label_resultados {
+    font-size: 16pt;
+    font-weight: 600;
+    color: #1f3c88;
+}
+
+/* Labels de datos */
+QLabel#label,
+QLabel#label_2,
+QLabel#label_3,
+QLabel#label_4,
+QLabel#label_5,
+QLabel#label_B0,
+QLabel#label_B1,
+QLabel#label_r,
+QLabel#label_r2,
+QLabel#label_yk {
+    font-weight: 500;
+    color: #34495e;
+}
+
+/* Label xk */
+QLabel#label_xk {
+    font-weight: 600;
+    color: #1f3c88;
+    font-size: 11pt;
+}
+
+/* Resultados tipo caja */
+QLabel[objectName^=&quot;TextLabel&quot;] {
+    background-color: #ffffff;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    padding: 6px;
+    color: #2f3640;
+}
+
+/* ================== INPUT ================== */
+QLineEdit#lineEdit {
+    background-color: #ffffff;
+    border: 2px solid #4a69bd;
+    border-radius: 10px;
+    padding: 6px;
+    min-height: 24px;
+    color: #2f3640;
+}
+
+QLineEdit#lineEdit:focus {
+    border: 2px solid #1f3c88;
+}
+
+/* ================== BOTONES CASOS ================== */
+QPushButton#boton_caso1,
+QPushButton#boton_caso2,
+QPushButton#boton_caso3,
+QPushButton#boton_caso4 {
+    background-color: #dff9fb;
+    border: 1px solid #c7ecee;
+    border-radius: 10px;
+    padding: 6px;
+    color: #130f40;
+
+    /* 🔥 MISMO TAMAÑO */
+    min-width: 100px;
+    max-width: 100px;
+    min-height: 32px;
+    max-height: 32px;
+}
+
+QPushButton#boton_caso1:hover,
+QPushButton#boton_caso2:hover,
+QPushButton#boton_caso3:hover,
+QPushButton#boton_caso4:hover {
+    background-color: #c7ecee;
+}
+
+/* ================== BOTÓN PRINCIPAL ================== */
+QPushButton#boton_calcular {
+    background-color: #4a69bd;
+    color: white;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: 600;
+    min-height: 36px;
+}
+
+QPushButton#boton_calcular:hover {
+    background-color: #3c55a5;
+}
+
+QPushButton#boton_calcular:pressed {
+    background-color: #2e3e86;
+}</string>
+  </property>
+  <widget class="QWidget" name="gridLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>10</y>
+     <width>211</width>
+     <height>221</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="5" column="0">
+     <widget class="QLabel" name="label_yk">
+      <property name="text">
+       <string>yk</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_B1">
+      <property name="text">
+       <string>B1</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_B0">
+      <property name="text">
+       <string>B0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="label_r">
+      <property name="text">
+       <string>r</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="0">
+     <widget class="QLabel" name="label_r2">
+      <property name="text">
+       <string>r2</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLabel" name="label_5">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="1">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="1">
+     <widget class="QLabel" name="label_4">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0" colspan="2">
+     <widget class="QLabel" name="label_resultados">
+      <property name="text">
+       <string>Resultados</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QWidget" name="gridLayoutWidget_2">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>256</width>
+     <height>221</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="3" column="0" colspan="2">
+     <widget class="QPushButton" name="boton_calcular">
+      <property name="text">
+       <string>Calcular</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QPushButton" name="boton_caso3">
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="text">
+       <string>caso 3</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QPushButton" name="boton_caso2">
+      <property name="text">
+       <string>caso 2</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QPushButton" name="boton_caso1">
+      <property name="text">
+       <string>caso 1</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QPushButton" name="boton_caso4">
+      <property name="text">
+       <string>caso 4</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="lineEdit"/>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="label_xk">
+      <property name="text">
+       <string>xk</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
