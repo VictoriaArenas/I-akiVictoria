@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>677</width>
-    <height>300</height>
+    <height>452</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -178,6 +178,16 @@ QLineEdit:focus {
      </widget>
     </item>
    </layout>
+  </widget>
+  <widget class="QWidget" name="widget_grafica" native="true">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>140</y>
+     <width>421</width>
+     <height>291</height>
+    </rect>
+   </property>
   </widget>
  </widget>
  <resources/>
