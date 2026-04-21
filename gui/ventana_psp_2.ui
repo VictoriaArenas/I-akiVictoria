@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>677</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>PSP 2 - Regla de Simpson</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Fondo general */
+QDialog {
+    background-color: #f8fafc;
+    font-family: &quot;Segoe UI&quot;, &quot;Poppins&quot;, sans-serif;
+}
+
+/* Labels generales */
+QLabel {
+    color: #374151;
+    font-size: 14px;
+}
+
+/* Título principal */
+#label {
+    font-size: 22px;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* Labels secundarios */
+#label_2, #label_3, #label_4 {
+    color: #6b7280;
+}
+
+/* Inputs */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1.5px solid #4f46e5;
+}
+
+/* Botón principal */
+#boton_calcular {
+    background-color: #4f46e5;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#boton_calcular:hover {
+    background-color: #4338ca;
+}
+
+#boton_calcular:pressed {
+    background-color: #3730a3;
+}
+
+/* Resultados */
+#label_p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+#label_segs {
+    font-size: 16px;
+    font-weight: 500;
+    color: #4f46e5;
+}</string>
+  </property>
+  <widget class="QWidget" name="gridLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>176</width>
+     <height>176</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>num_seg =</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="label_4">
+      <property name="text">
+       <string>E =</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="lineEdit_numseg">
+      <property name="text">
+       <string>10</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="lineEdit_x"/>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>x=</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="lineEdit_dof">
+      <property name="text">
+       <string>9</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>dof = </string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QLineEdit" name="lineEdit_E">
+      <property name="text">
+       <string>0.00001</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QWidget" name="gridLayoutWidget_2">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>20</y>
+     <width>451</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <widget class="QLabel" name="label_segs">
+      <property name="text">
+       <string>Segmentos =</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLabel" name="label_p">
+      <property name="text">
+       <string>p=</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0" colspan="2">
+     <widget class="QPushButton" name="boton_calcular">
+      <property name="text">
+       <string>Calcular</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
