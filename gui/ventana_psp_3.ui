@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>475</width>
+    <height>425</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ================== GENERAL ================== */
+QDialog {
+    background-color: #f4f6f8;
+    font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Helvetica Neue&quot;;
+    font-size: 10pt;
+}
+
+/* ================== LABELS ================== */
+QLabel {
+    color: #2c3e50;
+}
+
+QLabel#label_x {
+    font-size: 13pt;
+    font-weight: 600;
+    color: #1f3c88;
+}
+
+QLabel#label,
+QLabel#label_2 {
+    font-weight: 500;
+    color: #34495e;
+}
+
+/* ================== INPUTS ================== */
+QLineEdit#lineEdit_p,
+QLineEdit#lineEdit_dof {
+    background-color: #ffffff;
+    border: 2px solid #4a69bd;
+    border-radius: 10px;
+    padding: 6px;
+    min-height: 24px;
+    color: #2f3640;
+}
+
+QLineEdit#lineEdit_p:focus,
+QLineEdit#lineEdit_dof:focus {
+    border: 2px solid #1f3c88;
+}
+
+/* ================== BOTONES CASOS ================== */
+QPushButton#boton_caso1,
+QPushButton#boton_caso2,
+QPushButton#boton_caso3 {
+    background-color: #dff9fb;
+    border: 1px solid #c7ecee;
+    border-radius: 10px;
+    padding: 6px;
+    color: #130f40;
+    min-width: 100px;
+    max-width: 100px;
+    min-height: 32px;
+    max-height: 32px;
+}
+
+QPushButton#boton_caso1:hover,
+QPushButton#boton_caso2:hover,
+QPushButton#boton_caso3:hover {
+    background-color: #c7ecee;
+}
+
+/* ================== BOTÓN CALCULAR ================== */
+QPushButton#boton_calcular {
+    background-color: #4a69bd;
+    color: white;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: 600;
+    min-height: 36px;
+}
+
+QPushButton#boton_calcular:hover {
+    background-color: #3c55a5;
+}
+
+QPushButton#boton_calcular:pressed {
+    background-color: #2e3e86;
+}
+
+/* ================== WIDGET GRAFICA ================== */
+QWidget#widget_grafica {
+    background-color: #ffffff;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+}</string>
+  </property>
+  <widget class="QLineEdit" name="lineEdit_p">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>140</y>
+     <width>113</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>p=</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_dof">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>90</y>
+     <width>113</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>dof=</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso1">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>90</y>
+     <width>114</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso2">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>30</y>
+     <width>114</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 2</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso3">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>30</y>
+     <width>114</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 3</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_calcular">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>220</y>
+     <width>75</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Calcular</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_x">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>40</y>
+     <width>141</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>x:</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="widget_grafica" native="true">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>160</y>
+     <width>261</width>
+     <height>221</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

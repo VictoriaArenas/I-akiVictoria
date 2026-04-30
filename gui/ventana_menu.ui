@@ -29,6 +29,8 @@
     </property>
     <addaction name="boton_psp1"/>
     <addaction name="boton_psp2"/>
+    <addaction name="boton_psp3"/>
+    <addaction name="boton_psp4"/>
     <addaction name="boton_salir"/>
    </widget>
    <addaction name="menuEjercicios"/>
@@ -47,6 +49,16 @@
   <action name="boton_salir">
    <property name="text">
     <string>Salir</string>
+   </property>
+  </action>
+  <action name="boton_psp3">
+   <property name="text">
+    <string>PSP 3</string>
+   </property>
+  </action>
+  <action name="boton_psp4">
+   <property name="text">
+    <string>PSP 4</string>
    </property>
   </action>
  </widget>
