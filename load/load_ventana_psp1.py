@@ -1,4 +1,4 @@
-import sys
+
 from PyQt5 import QtWidgets, uic
 from psp.ejercicio1.psp1 import RegresionLineal
 

@@ -1,4 +1,4 @@
-import sys
+
 import math
 import numpy as np
 from PyQt5 import QtWidgets, uic
